@@ -1,0 +1,36 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+/.yarn/*
+# `.yarn/plugins` and `.yarn/releases` contain the Yarn releases used in the current repository (as defined by yarn set version).
+# You will want to keep them versioned
+# (this prevents potential issues if, say, two engineers use different Yarn versions with different features).
+!/.yarn/releases
+!/.yarn/plugins
